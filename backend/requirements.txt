@@ -1,0 +1,8 @@
+fastapi[standard]>=0.115.0
+sqlalchemy[asyncio]>=2.0.0
+psycopg[binary,pool]>=3.2.0
+pydantic-settings>=2.5.0
+pydantic[email]>=2.9.0
+alembic>=1.13.0
+cors-headers>=0.5.0
+uvicorn>=0.31.0
